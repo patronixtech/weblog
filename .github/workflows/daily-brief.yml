@@ -27,6 +27,9 @@ jobs:
       - name: Generate daily brief
         run: node scripts/generate-daily-brief.mjs
 
+      - name: Purge briefs older than 7 days
+        run: node scripts/purge-daily-briefs.mjs
+
       - name: Build site
         run: npm run build
 
